@@ -378,5 +378,81 @@
    }
   ],
   "note": "期間 11/16〜11/22。前回記録(11/2〜11/8)はユーザー35・セッション37・表示46 → 26・29・36に減。Organic Search 19→16、Organic Social 8→5。検索からのセッションはエンゲージメント率87.5%・平均1分15秒。11/17書き直しの初心者5選が2閲覧。過去28日(10/26〜11/22)は表示177・ユーザー127"
+ },
+ {
+  "date": "2026-11-30",
+  "range": "過去7日",
+  "users": 41,
+  "sessions": 47,
+  "views": 57,
+  "channels": [
+   {
+    "ch": "Organic Search",
+    "sessions": 31
+   },
+   {
+    "ch": "Direct",
+    "sessions": 10
+   },
+   {
+    "ch": "AI Assistant",
+    "sessions": 3
+   },
+   {
+    "ch": "Organic Social",
+    "sessions": 3
+   }
+  ],
+  "pages": [
+   {
+    "path": "/",
+    "views": 34
+   },
+   {
+    "path": "/blog/gajumaru-care.html",
+    "views": 4
+   },
+   {
+    "path": "/blog/gomunoki-care.html",
+    "views": 4
+   },
+   {
+    "path": "/blog/pot-cover-select.html",
+    "views": 3
+   },
+   {
+    "path": "/blog/",
+    "views": 2
+   },
+   {
+    "path": "/blog/about-hygge.html",
+    "views": 2
+   },
+   {
+    "path": "/blog/kumamoto-kanyoshokubutsu-shop.html",
+    "views": 2
+   },
+   {
+    "path": "/blog/monstera-care-kumamoto.html",
+    "views": 2
+   },
+   {
+    "path": "/blog/beginner-plants-5.html",
+    "views": 1
+   },
+   {
+    "path": "/blog/selloum-care.html",
+    "views": 1
+   },
+   {
+    "path": "/blog/winter-plants-care.html",
+    "views": 1
+   },
+   {
+    "path": "/index.html",
+    "views": 1
+   }
+  ],
+  "note": "期間 11/23〜11/29。前回(11/16〜11/22)26・29・36 → 41・47・57に増。Organic Search 16→31。チャネルに「AI Assistant」3セッションが初めて出た。ユーザー数はページ別のアクティブユーザー合計41"
  }
 ]
