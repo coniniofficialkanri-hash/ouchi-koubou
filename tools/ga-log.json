@@ -454,5 +454,53 @@
    }
   ],
   "note": "期間 11/23〜11/29。前回(11/16〜11/22)26・29・36 → 41・47・57に増。Organic Search 16→31。チャネルに「AI Assistant」3セッションが初めて出た。ユーザー数はページ別のアクティブユーザー合計41"
+ },
+ {
+  "date": "2026-12-07",
+  "range": "過去7日",
+  "users": 30,
+  "sessions": 35,
+  "views": 40,
+  "channels": [
+   {
+    "ch": "Organic Search",
+    "sessions": 25
+   },
+   {
+    "ch": "AI Assistant",
+    "sessions": 3
+   },
+   {
+    "ch": "Direct",
+    "sessions": 3
+   },
+   {
+    "ch": "Organic Social",
+    "sessions": 3
+   },
+   {
+    "ch": "Referral",
+    "sessions": 1
+   }
+  ],
+  "pages": [
+   {
+    "path": "/",
+    "views": 34
+   },
+   {
+    "path": "/blog/gajumaru-care.html",
+    "views": 3
+   },
+   {
+    "path": "/blog/gomunoki-care.html",
+    "views": 2
+   },
+   {
+    "path": "/blog/bikakushida-care.html",
+    "views": 1
+   }
+  ],
+  "note": "期間 11/30〜12/6。前週41・47・57から減。Organic Search 31→25。AI Assistant は2週続けて3セッション。エンゲージメント率40%（前回より低い）"
  }
 ]
