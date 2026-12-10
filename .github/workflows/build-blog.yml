@@ -37,3 +37,50 @@ jobs:
             git commit -m "chore: rebuild blog pages [skip ci]"
             git push
           fi
+
+      # 2026-12-10〜 このビルドで新しく増えた記事（blog/*.html）を Concierge（秘書アプリ）のタイムラインに1本ずつ記録する。
+      # （Mac の巡回が書いて push する週1本は、Mac 側が別に送る。ここで拾うのはスプレッドシート側の記事など、このビルドで初めて出たもの）
+      # Secrets の HISHO_TOKEN（Concierge の送り元 blog の合言葉）が無ければ何もしない。送れなくてもこのワークフローは失敗にしない
+      - name: Concierge に記録を送る
+        if: success()
+        continue-on-error: true
+        env:
+          HISHO_TOKEN: ${{ secrets.HISHO_TOKEN }}
+          BASE_SHA: ${{ github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$HISHO_TOKEN" ]; then echo "HISHO_TOKEN が無いので Concierge には送らない"; exit 0; fi
+          added=$(git diff --diff-filter=A --name-only "$BASE_SHA" HEAD -- 'blog/*.html' | grep -v '^blog/index\.html$' || true)
+          [ -n "$added" ] || { echo "新しい記事なし"; exit 0; }
+          for f in $added; do
+            slug=$(basename "$f" .html)
+            title=$(grep -o '<title>[^<]*' "$f" | head -1 | sed -e 's/<title>//' -e 's/｜HYGGE（ヒュッゲ）熊本$//')
+            desc=$(grep -o 'name="description" content="[^"]*' "$f" | head -1 | sed 's/.*content="//')
+            url=$(grep -o '<link rel="canonical" href="[^"]*' "$f" | head -1 | sed 's/.*href="//')
+            img=$(grep -o 'property="og:image" content="[^"]*' "$f" | head -1 | sed 's/.*content="//')
+            jq -n --arg t "HYGGEブログに記事を公開：${title:-$slug}" --arg b "$desc" --arg u "${url:-https://hygge-kumamoto.com/blog/$slug.html}" \
+              --arg img "$img" --arg run "$RUN_URL" --arg d "once:blog:hygge:$slug" \
+              '{title: $t, body: $b, level: "info", links: [{label: "記事を開く", url: $u}, {label: "実行の記録", url: $run}], images: (if $img == "" then [] else [$img] end), dedupe: $d}' \
+              > "$RUNNER_TEMP/hisho.json"
+            curl -sS -m 30 -X POST "https://hisho.thetoyou-tools.com/hooks/blog" \
+              -H "Authorization: Bearer $HISHO_TOKEN" -H "Content-Type: application/json" \
+              -H "User-Agent: ouchi-koubou-actions/1.0 (+build-blog.yml)" \
+              --data-binary @"$RUNNER_TEMP/hisho.json" || echo "Concierge に送れなかった: $slug"
+            echo
+          done
+
+      - name: 失敗したら Concierge に記録を送る
+        if: failure()
+        continue-on-error: true
+        env:
+          HISHO_TOKEN: ${{ secrets.HISHO_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$HISHO_TOKEN" ]; then exit 0; fi
+          jq -n --arg run "$RUN_URL" --arg d "once:blog:hygge-build-fail:${{ github.run_id }}" \
+            '{title: "⚠️ HYGGEブログの自動ビルドが失敗しました", body: "毎朝6時のブログ再生成（build-blog.js）が失敗しました。サイトは前回のまま公開されています。", level: "warn", links: [{label: "実行の記録", url: $run}], dedupe: $d}' \
+            > "$RUNNER_TEMP/hisho.json"
+          curl -sS -m 30 -X POST "https://hisho.thetoyou-tools.com/hooks/blog" \
+            -H "Authorization: Bearer $HISHO_TOKEN" -H "Content-Type: application/json" \
+            -H "User-Agent: ouchi-koubou-actions/1.0 (+build-blog.yml)" \
+            --data-binary @"$RUNNER_TEMP/hisho.json" || true
