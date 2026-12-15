@@ -448,5 +448,30 @@
       "[記事] hokuo-zakka-select.html の本文が1270字（3000字以上が目安）",
       "[記事] gift-plants-kumamoto.html の本文が1317字（3000字以上が目安）"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "ok": 17,
+    "warn": 4,
+    "bad": 1,
+    "issues": [
+      "[記事] 本文が薄いため noindex 中 1本（書き直し待ち）: green-life.html",
+      "[サイトマップ] 未掲載の記事 1件: kokedama-guide.html",
+      "[記事] gardening-zakka-kumamoto.html の本文が1095字（3000字以上が目安）",
+      "[記事] hokuo-zakka-select.html の本文が1270字（3000字以上が目安）",
+      "[記事] gift-plants-kumamoto.html の本文が1317字（3000字以上が目安）"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "ok": 18,
+    "warn": 4,
+    "bad": 0,
+    "issues": [
+      "[記事] 本文が薄いため noindex 中 1本（書き直し待ち）: green-life.html",
+      "[記事] gardening-zakka-kumamoto.html の本文が1095字（3000字以上が目安）",
+      "[記事] hokuo-zakka-select.html の本文が1270字（3000字以上が目安）",
+      "[記事] gift-plants-kumamoto.html の本文が1317字（3000字以上が目安）"
+    ]
   }
 ]
