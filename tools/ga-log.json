@@ -502,5 +502,69 @@
    }
   ],
   "note": "期間 11/30〜12/6。前週41・47・57から減。Organic Search 31→25。AI Assistant は2週続けて3セッション。エンゲージメント率40%（前回より低い）"
+ },
+ {
+  "date": "2026-12-21",
+  "range": "過去7日",
+  "users": 39,
+  "sessions": 42,
+  "views": 52,
+  "channels": [
+   {
+    "ch": "Organic Search",
+    "sessions": 30
+   },
+   {
+    "ch": "Organic Social",
+    "sessions": 8
+   },
+   {
+    "ch": "Direct",
+    "sessions": 2
+   },
+   {
+    "ch": "Referral",
+    "sessions": 2
+   }
+  ],
+  "pages": [
+   {
+    "path": "/",
+    "views": 33
+   },
+   {
+    "path": "/blog/gomunoki-care.html",
+    "views": 7
+   },
+   {
+    "path": "/blog/kumamoto-kanyoshokubutsu-shop.html",
+    "views": 4
+   },
+   {
+    "path": "/blog/about-hygge.html",
+    "views": 2
+   },
+   {
+    "path": "/blog/alocasia-care.html",
+    "views": 2
+   },
+   {
+    "path": "/blog/bikakushida-care.html",
+    "views": 1
+   },
+   {
+    "path": "/blog/gajumaru-care.html",
+    "views": 1
+   },
+   {
+    "path": "/blog/pot-cover-select.html",
+    "views": 1
+   },
+   {
+    "path": "/blog/winter-plants-care.html",
+    "views": 1
+   }
+  ],
+  "note": "期間 12/14〜12/20。GAの前週比はセッション -31.1%・ユーザー -27.8%。AI Assistant は0（前の週はあり）。12/14 は未取得"
  }
 ]

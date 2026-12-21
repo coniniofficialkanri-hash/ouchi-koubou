@@ -2375,5 +2375,333 @@
    }
   ],
   "note": "gomunoki-care の #h1〜#h4（見出しへのリンク）にも各128〜136表示あり。ページ一覧からは除外"
+ },
+ {
+  "date": "2026-12-21",
+  "range": "過去28日（2026-11-22〜12-19）",
+  "clicks": 90,
+  "impr": 3600,
+  "ctr": 2.5,
+  "pos": 8.4,
+  "queries": [
+   {
+    "q": "ヒュッゲ",
+    "clicks": 5,
+    "impr": 23,
+    "ctr": 21.7,
+    "pos": 2.6
+   },
+   {
+    "q": "観葉植物 熊本",
+    "clicks": 4,
+    "impr": 95,
+    "ctr": 4.2,
+    "pos": 11.6
+   },
+   {
+    "q": "ゴムの木 葉が落ちる",
+    "clicks": 2,
+    "impr": 236,
+    "ctr": 0.8,
+    "pos": 10.0
+   },
+   {
+    "q": "ヒュッゲ 熊本",
+    "clicks": 2,
+    "impr": 15,
+    "ctr": 13.3,
+    "pos": 3.0
+   },
+   {
+    "q": "熊本 観葉植物",
+    "clicks": 1,
+    "impr": 56,
+    "ctr": 1.8,
+    "pos": 10.6
+   },
+   {
+    "q": "鉢カバー サイズ",
+    "clicks": 1,
+    "impr": 31,
+    "ctr": 3.2,
+    "pos": 10.1
+   },
+   {
+    "q": "ゴムの木 葉っぱが落ちる",
+    "clicks": 1,
+    "impr": 14,
+    "ctr": 7.1,
+    "pos": 10.9
+   },
+   {
+    "q": "熊本雑貨屋 北欧",
+    "clicks": 1,
+    "impr": 11,
+    "ctr": 9.1,
+    "pos": 9.0
+   },
+   {
+    "q": "ゴムの木 冬",
+    "clicks": 1,
+    "impr": 11,
+    "ctr": 9.1,
+    "pos": 12.3
+   },
+   {
+    "q": "観葉植物",
+    "clicks": 1,
+    "impr": 8,
+    "ctr": 12.5,
+    "pos": 8.8
+   },
+   {
+    "q": "熊本 観葉植物専門店",
+    "clicks": 1,
+    "impr": 4,
+    "ctr": 25.0,
+    "pos": 4.2
+   },
+   {
+    "q": "セローム",
+    "clicks": 0,
+    "impr": 232,
+    "ctr": 0.0,
+    "pos": 6.4
+   },
+   {
+    "q": "ゴムの木 育て方 葉が落ちる",
+    "clicks": 0,
+    "impr": 82,
+    "ctr": 0.0,
+    "pos": 10.8
+   },
+   {
+    "q": "ゴムの木 冬 葉が落ちる",
+    "clicks": 0,
+    "impr": 55,
+    "ctr": 0.0,
+    "pos": 9.0
+   },
+   {
+    "q": "ゴムの木 葉が全て落ちた 冬",
+    "clicks": 0,
+    "impr": 42,
+    "ctr": 0.0,
+    "pos": 9.5
+   },
+   {
+    "q": "ゴムの木の葉が落ちる",
+    "clicks": 0,
+    "impr": 34,
+    "ctr": 0.0,
+    "pos": 9.9
+   },
+   {
+    "q": "hygge",
+    "clicks": 0,
+    "impr": 20,
+    "ctr": 0.0,
+    "pos": 4.6
+   },
+   {
+    "q": "熊本観葉植物専門店",
+    "clicks": 0,
+    "impr": 17,
+    "ctr": 0.0,
+    "pos": 7.3
+   },
+   {
+    "q": "ゴムの木葉っぱが落ちる",
+    "clicks": 0,
+    "impr": 17,
+    "ctr": 0.0,
+    "pos": 10.8
+   },
+   {
+    "q": "ゴムの木 落葉",
+    "clicks": 0,
+    "impr": 15,
+    "ctr": 0.0,
+    "pos": 6.8
+   },
+   {
+    "q": "アロカシア グリーンベルベット 葉が垂れる",
+    "clicks": 0,
+    "impr": 15,
+    "ctr": 0.0,
+    "pos": 8.6
+   },
+   {
+    "q": "アロカシア 葉が垂れる",
+    "clicks": 0,
+    "impr": 13,
+    "ctr": 0.0,
+    "pos": 8.7
+   },
+   {
+    "q": "ヒュッゲ 雑貨",
+    "clicks": 0,
+    "impr": 11,
+    "ctr": 0.0,
+    "pos": 24.4
+   },
+   {
+    "q": "熊本 園芸店",
+    "clicks": 0,
+    "impr": 5,
+    "ctr": 0.0,
+    "pos": 16.4
+   }
+  ],
+  "pages": [
+   {
+    "page": "https://hygge-kumamoto.com/",
+    "clicks": 54,
+    "impr": 839,
+    "ctr": 6.4,
+    "pos": 6.1
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/gomunoki-care.html",
+    "clicks": 11,
+    "impr": 1171,
+    "ctr": 0.9,
+    "pos": 9.3
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/pot-cover-select.html",
+    "clicks": 6,
+    "impr": 285,
+    "ctr": 2.1,
+    "pos": 7.9
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/kumamoto-kanyoshokubutsu-shop.html",
+    "clicks": 6,
+    "impr": 233,
+    "ctr": 2.6,
+    "pos": 10.2
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/gajumaru-care.html",
+    "clicks": 5,
+    "impr": 416,
+    "ctr": 1.2,
+    "pos": 8.9
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/about-hygge.html",
+    "clicks": 4,
+    "impr": 54,
+    "ctr": 7.4,
+    "pos": 5.1
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/monstera-care-kumamoto.html",
+    "clicks": 3,
+    "impr": 92,
+    "ctr": 3.3,
+    "pos": 8.7
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/alocasia-care.html",
+    "clicks": 1,
+    "impr": 157,
+    "ctr": 0.6,
+    "pos": 7.9
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/winter-plants-care.html",
+    "clicks": 1,
+    "impr": 68,
+    "ctr": 1.5,
+    "pos": 9.8
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/selloum-care.html",
+    "clicks": 0,
+    "impr": 280,
+    "ctr": 0.0,
+    "pos": 6.8
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/beginner-plants-5.html",
+    "clicks": 0,
+    "impr": 26,
+    "ctr": 0.0,
+    "pos": 34.0
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/hokuo-zakka-select.html",
+    "clicks": 0,
+    "impr": 22,
+    "ctr": 0.0,
+    "pos": 19.3
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/gardening-zakka-kumamoto.html",
+    "clicks": 0,
+    "impr": 20,
+    "ctr": 0.0,
+    "pos": 8.0
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/",
+    "clicks": 0,
+    "impr": 12,
+    "ctr": 0.0,
+    "pos": 4.2
+   },
+   {
+    "page": "https://hygge-kumamoto.com/blog/gift-plants-kumamoto.html",
+    "clicks": 0,
+    "impr": 11,
+    "ctr": 0.0,
+    "pos": 8.8
+   }
+  ],
+  "genai": {
+   "clicks": 25,
+   "impr": 415,
+   "ctr": 6.0,
+   "pages": [
+    {
+     "path": "/",
+     "clicks": 12,
+     "impr": 107
+    },
+    {
+     "path": "/blog/gomunoki-care.html",
+     "clicks": 6,
+     "impr": 93
+    },
+    {
+     "path": "/blog/kumamoto-kanyoshokubutsu-shop.html",
+     "clicks": 3,
+     "impr": 7
+    },
+    {
+     "path": "/blog/gajumaru-care.html",
+     "clicks": 1,
+     "impr": 83
+    },
+    {
+     "path": "/blog/pot-cover-select.html",
+     "clicks": 1,
+     "impr": 51
+    },
+    {
+     "path": "/blog/alocasia-care.html",
+     "clicks": 1,
+     "impr": 25
+    },
+    {
+     "path": "/blog/monstera-care-kumamoto.html",
+     "clicks": 1,
+     "impr": 21
+    }
+   ]
+  },
+  "note": "表示回数の合計は画面の丸め表示（3600）。見出しへのリンク（#h1〜#h4）は除外。genai は Search Console の「生成AI機能」レポート（ベータ）で初めて記録。12/14 は未取得"
  }
 ]
